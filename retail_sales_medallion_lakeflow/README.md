@@ -3,6 +3,7 @@
 An end-to-end retail sales ETL pipeline on **Azure Databricks**, built with **Lakeflow Spark Declarative Pipelines (SQL)** and the **Medallion Architecture** (Bronze → Silver → Gold). It turns a raw, messy sales CSV into trusted, business-ready reporting tables, with data-quality tracking and reconciliation across layers.
 
 ![Architecture](Images/architecture.png)
+
 ## Table of Contents
 - [Business Problem](#business-problem)
 - [Architecture](#architecture)
@@ -33,7 +34,8 @@ A mid-sized omnichannel retailer receives sales data as CSV files. Reporting is 
 | Gold | Serve business questions | Monthly trends, product performance, data-quality summary |
 
 ## Pipeline Lineage
-![Pipeline lineage](images/pipeline_lineage.png)
+
+![Pipeline Lineage](Images/pipeline_lineage.png)
 
 | Object | Type | Description |
 |--------|------|-------------|
