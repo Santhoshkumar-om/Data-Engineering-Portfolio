@@ -99,7 +99,7 @@ manufacturing_analytics_lakeflow/
 - `gold_downtime_analysis`: downtime totals and reasons
 
 ## Data Quality Rules
-See [`docs/data_quality_rules.md`](docs/data_quality_rules.md) for full validation rules per source.
+See [data_quality_rules](https://github.com/Santhoshkumar-om/Data-Engineering-Portfolio/blob/main/manufacturing_analytics_lakeflow/docs/data_quality_rules.md) for full validation rules per source.
 
 ## Reconciliation
 | Check | Result |
@@ -118,7 +118,7 @@ See [`docs/data_quality_rules.md`](docs/data_quality_rules.md) for full validati
 
 ## Documentation
 - [SQL Catalog](./docs/Manufacturing_Data_SQL_Catalog.md)
-- [Data Quality Rules](./docs/data_quality_rules.md)
+- [data_quality_rules](https://github.com/Santhoshkumar-om/Data-Engineering-Portfolio/blob/main/manufacturing_analytics_lakeflow/docs/data_quality_rules.md)
 
 ## Key Learnings
 - Auto Loader with `pathGlobFilter` to ingest multiple CSV types from one landing volume
