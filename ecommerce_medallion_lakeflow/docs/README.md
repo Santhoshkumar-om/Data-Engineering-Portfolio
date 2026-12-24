@@ -37,7 +37,8 @@ An e-commerce business receives order data as CSV files in a Unity Catalog Volum
 
 ## Pipeline Lineage
 
-![Pipeline Lineage](Images/pipeline_lineage.png)
+<img width="1066" height="270" alt="image" src="https://github.com/user-attachments/assets/a9550130-012c-4f11-a31e-097c6fe1eaac" />
+
 
 | Object | Type | Description |
 |--------|------|-------------|
