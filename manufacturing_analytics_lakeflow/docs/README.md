@@ -2,7 +2,8 @@
 
 An end-to-end manufacturing data engineering pipeline on **Databricks**, built with **PySpark**, **Delta Lake**, and **Lakeflow Spark Declarative Pipelines** using the **Medallion Architecture** (Bronze → Silver → Gold), orchestrated by **Databricks Workflows** and reported via **Databricks AI/BI Dashboard**.
 
-![Architecture](Images/architecture.png)
+<img width="1226" height="817" alt="image" src="https://github.com/user-attachments/assets/6961df74-1612-47fd-b67c-3b30c8abfdd7" />
+
 
 ## Table of Contents
 - [Business Problem](#business-problem)
@@ -32,7 +33,8 @@ A manufacturing company operates multiple factories and production lines, collec
 
 ## Pipeline Lineage
 
-![Pipeline Lineage](Images/pipeline_lineage.png)
+<img width="812" height="557" alt="image" src="https://github.com/user-attachments/assets/3cc58cb3-9db0-47d1-9858-ca23ecd698c1" />
+
 
 Pipeline: **`Manufacturing_Analytics_ETL_SDP`**
 
