@@ -2,7 +2,7 @@
 
 An end-to-end e-commerce ETL pipeline on **Databricks**, built with **Lakeflow Spark Declarative Pipelines (Python)** and the **Medallion Architecture** (Bronze → Silver → Gold). It transforms raw e-commerce order data into trusted, business-ready reporting tables with ingestion metadata, cleaned and typed Silver tables, and four Gold business aggregates.
 
-![Architecture](Images/architecture.png)
+![Architecture](./Images/architecture.png)
 
 ## Table of Contents
 - [Business Problem](#business-problem)
