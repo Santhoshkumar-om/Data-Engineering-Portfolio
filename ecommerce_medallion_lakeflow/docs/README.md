@@ -2,7 +2,8 @@
 
 An end-to-end e-commerce ETL pipeline on **Databricks**, built with **Lakeflow Spark Declarative Pipelines (Python)** and the **Medallion Architecture** (Bronze → Silver → Gold). It transforms raw e-commerce order data into trusted, business-ready reporting tables with ingestion metadata, cleaned and typed Silver tables, and four Gold business aggregates.
 
-![Architecture](Images/architecture.png)
+<img width="542" height="618" alt="image" src="https://github.com/user-attachments/assets/5637f654-9764-4ba3-b261-0fe668d3a89e" />
+
 
 ## Table of Contents
 - [Business Problem](#business-problem)
@@ -36,7 +37,8 @@ An e-commerce business receives order data as CSV files in a Unity Catalog Volum
 
 ## Pipeline Lineage
 
-![Pipeline Lineage](Images/pipeline_lineage.png)
+<img width="1066" height="270" alt="image" src="https://github.com/user-attachments/assets/a9550130-012c-4f11-a31e-097c6fe1eaac" />
+
 
 | Object | Type | Description |
 |--------|------|-------------|
@@ -136,7 +138,7 @@ ecommerce_medallion_lakeflow/
 | Type validity | Silver typed layer enforces schema and types |
 | Auditability | Raw data is always retained in Bronze |
 
-Details: [`docs/data_quality_rules.md`](docs/data_quality_rules.md)
+Details: [Data Quality Rules](https://github.com/Santhoshkumar-om/Data-Engineering-Portfolio/blob/main/ecommerce_medallion_lakeflow/docs/data_quality_rules.md)
 
 ## Reconciliation
 | Check | Result |
@@ -181,5 +183,5 @@ Details: [`docs/data_quality_rules.md`](docs/data_quality_rules.md)
 - Add reconciliation queries for row-count validation between layers
 
 ## Documentation
-- [SQL Catalog](./docs/Ecommerce_Medallion_SQL_Catalog.md)
-- [Data Quality Rules](./docs/data_quality_rules.md)
+- [Ecommerce_Medallion_SQL_Catalog](https://github.com/Santhoshkumar-om/Data-Engineering-Portfolio/blob/main/ecommerce_medallion_lakeflow/docs/Ecommerce_Medallion_SQL_Catalog.md)
+- [Data Quality Rules](https://github.com/Santhoshkumar-om/Data-Engineering-Portfolio/blob/main/ecommerce_medallion_lakeflow/docs/data_quality_rules.md)
