@@ -183,5 +183,5 @@ Details: [`docs/data_quality_rules.md`](docs/data_quality_rules.md)
 - Add reconciliation queries for row-count validation between layers
 
 ## Documentation
-- ([Ecommerce_Medallion_SQL_Catalog](https://github.com/Santhoshkumar-om/Data-Engineering-Portfolio/blob/main/ecommerce_medallion_lakeflow/docs/Ecommerce_Medallion_SQL_Catalog.md))
-- [Data Quality Rules]
+- [Ecommerce_Medallion_SQL_Catalog](https://github.com/Santhoshkumar-om/Data-Engineering-Portfolio/blob/main/ecommerce_medallion_lakeflow/docs/Ecommerce_Medallion_SQL_Catalog.md)
+- ([Data Quality Rules](https://github.com/Santhoshkumar-om/Data-Engineering-Portfolio/blob/main/ecommerce_medallion_lakeflow/docs/data_quality_rules.md))
