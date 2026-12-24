@@ -138,7 +138,7 @@ ecommerce_medallion_lakeflow/
 | Type validity | Silver typed layer enforces schema and types |
 | Auditability | Raw data is always retained in Bronze |
 
-Details: [`docs/data_quality_rules.md`](docs/data_quality_rules.md)
+Details: [`docs/data_quality_rules.md`](docs/data_quality_rules.md](https://github.com/Santhoshkumar-om/Data-Engineering-Portfolio/blob/main/ecommerce_medallion_lakeflow/docs/data_quality_rules.md))
 
 ## Reconciliation
 | Check | Result |
@@ -184,4 +184,4 @@ Details: [`docs/data_quality_rules.md`](docs/data_quality_rules.md)
 
 ## Documentation
 - [Ecommerce_Medallion_SQL_Catalog](https://github.com/Santhoshkumar-om/Data-Engineering-Portfolio/blob/main/ecommerce_medallion_lakeflow/docs/Ecommerce_Medallion_SQL_Catalog.md)
-- ([Data Quality Rules](https://github.com/Santhoshkumar-om/Data-Engineering-Portfolio/blob/main/ecommerce_medallion_lakeflow/docs/data_quality_rules.md))
+- [Data Quality Rules](https://github.com/Santhoshkumar-om/Data-Engineering-Portfolio/blob/main/ecommerce_medallion_lakeflow/docs/data_quality_rules.md)
