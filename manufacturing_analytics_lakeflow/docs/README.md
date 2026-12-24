@@ -117,7 +117,7 @@ See [data_quality_rules](https://github.com/Santhoshkumar-om/Data-Engineering-Po
 5. Schedule with **Databricks Workflows** and refresh the **AI/BI Dashboard**.
 
 ## Documentation
-- [SQL Catalog](./docs/Manufacturing_Data_SQL_Catalog.md)
+- [Manufacturing_Data_SQL_Catalog](https://github.com/Santhoshkumar-om/Data-Engineering-Portfolio/blob/main/manufacturing_analytics_lakeflow/docs/Manufacturing_Data_SQL_Catalog.md)
 - [data_quality_rules](https://github.com/Santhoshkumar-om/Data-Engineering-Portfolio/blob/main/manufacturing_analytics_lakeflow/docs/data_quality_rules.md)
 
 ## Key Learnings
